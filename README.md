@@ -11,6 +11,7 @@ Predicting Musical Emotion from Audio Features Using Machine Learning
 
 #Results:
 Click this link to see results:
+
 https://github.com/MikaylaLi/Summer-Research-2026/issues/1#issue-7141403116
 
 -The results show that musical audio features can be used to identify patterns associated with emotional categories. Valence and arousal were related, with different regions of the emotional space corresponding to Sad, Calm, Happy, and Tense music. For the ML model, Random Forest performed best overall, achieving the highest accuracy (0.665), precision (0.675), recall (0.665), and F1-score (0.600). 
